@@ -1,196 +1,485 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
-<meta charset="UTF-8">
-<title>امیر موسوی — رزومه</title>
-<meta name="claude:search" content="صفحه رزومه شخصی امیر موسوی، برنامه‌نویس فرانت‌اند و پایتون/جنگو، به زبان فارسی و راست‌چین. شامل بخش درباره من، مهارت‌ها، مسیر تحصیلی و حرفه‌ای، زبان‌ها و راه‌های ارتباطی. دارای پس‌زمینه گرادیانت متحرک و حباب‌های نورانی شناور با ظاهری مدرن و تکنولوژیک، شبیه یک صفحه رزومه یا پورتفولیوی توسعه‌دهنده.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    color-scheme: dark;
-    --ink:#120f26; --violet:#342b6b; --navy:#171c3f; --deep:#1c1440;
-    --teal:#22d3c5; --amber:#f2b705;
-    --text:#f5f3ff; --muted:#b6b1d8;
-    --line:rgba(245,243,255,.14);
-    --glass:rgba(255,255,255,.055);
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-padding-top:env(safe-area-inset-top,0px);}
-  html,body{height:100%;}
-  body{
-    font-family:'Vazirmatn',Tahoma,Arial,sans-serif;
-    background:var(--ink); color:var(--text);
-    min-height:100%; overflow-x:hidden; position:relative;
-    padding-top:env(safe-area-inset-top,0px);
-    padding-bottom:env(safe-area-inset-bottom,0px);
-  }
-  a{color:inherit;}
-  a:focus-visible, button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;}
+  <meta charset="UTF-8">
+  <title>امیر موسوی — رزومه</title>
+  <meta name="claude:search"
+    content="صفحه رزومه شخصی امیر موسوی، برنامه‌نویس فرانت‌اند و پایتون/جنگو، به زبان فارسی و راست‌چین. شامل بخش درباره من، مهارت‌ها، مسیر تحصیلی و حرفه‌ای، زبان‌ها و راه‌های ارتباطی. دارای پس‌زمینه گرادیانت متحرک و حباب‌های نورانی شناور با ظاهری مدرن و تکنولوژیک، شبیه یک صفحه رزومه یا پورتفولیوی توسعه‌دهنده.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #120f26;
+      --violet: #342b6b;
+      --navy: #171c3f;
+      --deep: #1c1440;
+      --teal: #22d3c5;
+      --amber: #f2b705;
+      --text: #f5f3ff;
+      --muted: #b6b1d8;
+      --line: rgba(245, 243, 255, .14);
+      --glass: rgba(255, 255, 255, .055);
+    }
 
-  .bg-animated{
-    position:fixed; inset:0; z-index:-2;
-    background:linear-gradient(-45deg,var(--ink),var(--violet),var(--deep),var(--navy));
-    background-size:400% 400%;
-    animation:gradientShift 20s ease infinite;
-  }
-  @keyframes gradientShift{
-    0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%}
-  }
-  .orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.4;z-index:-1;animation:float 14s ease-in-out infinite;}
-  .orb1{width:300px;height:300px;background:var(--teal);top:-80px;left:-80px;}
-  .orb2{width:240px;height:240px;background:var(--amber);bottom:6%;right:-70px;animation-delay:-5s;}
-  @keyframes float{0%,100%{transform:translateY(0)} 50%{transform:translateY(-36px)}}
-  @media (prefers-reduced-motion: reduce){
-    .bg-animated,.orb{animation:none;}
-  }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  .wrap{max-width:720px;margin:0 auto;padding:64px 24px 72px;}
+    html {
+      scroll-padding-top: env(safe-area-inset-top, 0px);
+    }
 
-  .hero{margin-bottom:0;}
-  .hero h1{font-size:clamp(2.1rem,6vw,3.1rem);font-weight:800;line-height:1.15;margin-bottom:10px;}
-  .hero .role{color:var(--muted);font-size:1.05rem;font-weight:500;margin-bottom:22px;}
-  .hero .intro{max-width:52ch;line-height:2;color:var(--text);font-weight:400;font-size:1.02rem;margin-bottom:32px;
-    border-right:3px solid var(--teal); padding-right:16px;}
+    html,
+    body {
+      height: 100%;
+    }
 
-  section{margin-bottom:0;}
-  section > h2{font-size:1.15rem;font-weight:700;margin-bottom:20px;}
+    body {
+      font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+      background: var(--ink);
+      color: var(--text);
+      min-height: 100%;
+      overflow-x: hidden;
+      position: relative;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
 
-  .skills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px;}
-  .skills span{
-    border:1px solid var(--line); padding:7px 16px;border-radius:999px;
-    font-size:.92rem;font-weight:500;color:var(--text);
-  }
+    a {
+      color: inherit;
+    }
 
-  .timeline{position:relative;padding-right:22px;border-right:1px solid var(--line);}
-  .t-item{position:relative;padding-bottom:22px;}
-  .t-item:last-child{padding-bottom:0;}
-  .t-item::before{
-    content:"";position:absolute;right:-27px;top:5px;width:10px;height:10px;border-radius:50%;
-    background:var(--teal);box-shadow:0 0 0 4px rgba(34,211,197,.18);
-  }
-  .t-item.alt::before{background:var(--amber);box-shadow:0 0 0 4px rgba(242,183,5,.18);}
-  .t-item h3{font-size:1rem;font-weight:700;margin-bottom:4px;}
-  .t-item p{color:var(--muted);font-size:.95rem;}
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 3px;
+    }
 
-  .langs{display:flex;flex-direction:column;gap:16px;margin-bottom:32px;}
-  .lang-row{display:flex;align-items:center;justify-content:space-between;gap:16px;}
-  .lang-row .name{font-weight:600;}
-  .lang-row .name small{display:block;color:var(--muted);font-weight:400;font-size:.85rem;margin-top:2px;}
-  .dots{display:flex;gap:6px;}
-  .dots span{width:9px;height:9px;border-radius:50%;background:var(--line);}
-  .dots span.on{background:var(--teal);}
+    .bg-animated {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: linear-gradient(-45deg, var(--ink), var(--violet), var(--deep), var(--navy));
+      background-size: 400% 400%;
+      animation: gradientShift 20s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%
+      }
+
+      50% {
+        background-position: 100% 50%
+      }
+
+      100% {
+        background-position: 0% 50%
+      }
+    }
+
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(70px);
+      opacity: .4;
+      z-index: -1;
+      animation: float 14s ease-in-out infinite;
+    }
+
+    .orb1 {
+      width: 300px;
+      height: 300px;
+      background: var(--teal);
+      top: -80px;
+      left: -80px;
+    }
+
+    .orb2 {
+      width: 240px;
+      height: 240px;
+      background: var(--amber);
+      bottom: 6%;
+      right: -70px;
+      animation-delay: -5s;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-36px)
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .bg-animated,
+      .orb {
+        animation: none;
+      }
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 72px;
+    }
+
+    .hero {
+      margin-bottom: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 6vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .hero .role {
+      color: var(--muted);
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+
+    .hero .intro {
+      max-width: 52ch;
+      line-height: 2;
+      color: var(--text);
+      font-weight: 400;
+      font-size: 1.02rem;
+      margin-bottom: 32px;
+      border-right: 3px solid var(--teal);
+      padding-right: 16px;
+    }
+
+    section {
+      margin-bottom: 0;
+    }
+
+    section>h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .skills span {
+      border: 1px solid var(--line);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: .92rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .timeline {
+      position: relative;
+      padding-right: 22px;
+      border-right: 1px solid var(--line);
+    }
+
+    .t-item {
+      position: relative;
+      padding-bottom: 22px;
+    }
+
+    .t-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .t-item::before {
+      content: "";
+      position: absolute;
+      right: -27px;
+      top: 5px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 0 4px rgba(34, 211, 197, .18);
+    }
+
+    .t-item.alt::before {
+      background: var(--amber);
+      box-shadow: 0 0 0 4px rgba(242, 183, 5, .18);
+    }
+
+    .t-item h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .t-item p {
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .langs {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .lang-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lang-row .name {
+      font-weight: 600;
+    }
+
+    .lang-row .name small {
+      display: block;
+      color: var(--muted);
+      font-weight: 400;
+      font-size: .85rem;
+      margin-top: 2px;
+    }
+
+    .dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--line);
+    }
+
+    .dots span.on {
+      background: var(--teal);
+    }
 
 
-  .contact-list{display:flex;flex-direction:column;gap:14px;}
-  .contact-list a{
-    display:flex; align-items:center; gap:12px;
-    padding:12px 6px; border-bottom:1px solid var(--line);
-    text-decoration:none; transition:padding-right .18s ease, color .18s ease;
-  }
-  .contact-list a:last-child{border-bottom:none;}
-  .contact-list a:hover{padding-right:14px;color:var(--teal);}
-  .contact-list .dot{width:8px;height:8px;border-radius:50%;flex:none;}
-  .dot.c1{background:var(--teal);} .dot.c2{background:var(--amber);} .dot.c3{background:#c084fc;}
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
 
-  .page-card{
-    background:rgba(18,15,38,.55);
-    border:1px solid var(--line);
-    border-radius:28px;
-    padding:48px 44px;
-    backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
-    box-shadow:0 20px 60px rgba(0,0,0,.35);
-  }
-  .page-card > *:not(:first-child){border-top:1px solid var(--line);padding-top:32px;}
+    .contact-list a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 6px;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+      transition: padding-right .18s ease, color .18s ease;
+    }
 
-  .hero-top{display:flex;align-items:center;gap:18px;margin-bottom:18px;}
-  .avatar{
-    width:72px;height:72px;border-radius:50%;flex:none;
-    display:flex;align-items:center;justify-content:center;
-    background:linear-gradient(135deg,var(--teal),var(--amber));
-    color:var(--ink);font-weight:800;font-size:1.3rem;
-  }
+    .contact-list a:last-child {
+      border-bottom: none;
+    }
 
-  @media(max-width:480px){
-    .wrap{padding:48px 18px 56px;}
-    .page-card{padding:32px 22px;}
-    .avatar{width:60px;height:60px;font-size:1.1rem;}
-  }
-</style>
+    .contact-list a:hover {
+      padding-right: 14px;
+      color: var(--teal);
+    }
+
+    .contact-list .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex: none;
+    }
+
+    .dot.c1 {
+      background: var(--teal);
+    }
+
+    .dot.c2 {
+      background: var(--amber);
+    }
+
+    .dot.c3 {
+      background: #c084fc;
+    }
+
+    .page-card {
+      background: rgba(18, 15, 38, .55);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 48px 44px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+    }
+
+    .page-card>*:not(:first-child) {
+      border-top: 1px solid var(--line);
+      padding-top: 32px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--teal), var(--amber));
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 1.3rem;
+    }
+
+    .avatar img {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--teal), var(--amber));
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 1.3rem;
+      background-size: cover;
+    }
+
+    @media(max-width:480px) {
+      .wrap {
+        padding: 48px 18px 56px;
+      }
+
+      .page-card {
+        padding: 32px 22px;
+      }
+
+      .avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
 </head>
+
 <body>
   <div class="bg-animated"></div>
   <div class="orb orb1"></div>
   <div class="orb orb2"></div>
 
   <main class="wrap">
-   <div class="page-card">
-    <header class="hero">
-      <div class="hero-top">
-        <div class="avatar" aria-hidden="true">ا.م</div>
-        <div class="hero-text">
-          <h1>امیر موسوی</h1>
-          <p class="role">برنامه‌نویس فرانت‌اند، پایتون و جنگو</p>
+    <div class="page-card">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="avatar" aria-hidden="true">
+            <img src="photo_2026-12-08_16-12-30.jpg" alt="avatar">
+          </div>
+          <div class="hero-text">
+            <h1>امیر موسوی</h1>
+            <p class="role">برنامه‌نویس فرانت‌اند، پایتون و جنگو</p>
+          </div>
         </div>
-      </div>
-      <p class="intro">علاقه‌ی من به هوش مصنوعی است. به نظرم هوش مصنوعی در سال‌های آینده بیشتر ما را غافلگیر خواهد کرد.</p>
-    </header>
+        <p class="intro">علاقه‌ی من به هوش مصنوعی است. به نظرم هوش مصنوعی در سال‌های آینده بیشتر ما را غافلگیر خواهد
+          کرد.</p>
+      </header>
 
-    <section>
-      <h2>مهارت‌ها</h2>
-      <div class="skills">
-        <span>Python</span><span>HTML</span><span>CSS</span><span>فرانت‌اند</span>
-        <span>Django</span><span>MySQL</span><span>Framework</span>
-      </div>
-    </section>
+      <section>
+        <h2>مهارت‌ها</h2>
+        <div class="skills">
+          <span>Python</span><span>HTML</span><span>CSS</span><span>فرانت‌اند</span>
+          <span>Django</span><span>MySQL</span><span>Framework</span>
+        </div>
+      </section>
 
-    <section style="margin-bottom:30px;">
-      <h2>مسیر تحصیلی و حرفه‌ای</h2>
-      <div class="timeline">
-        <div class="t-item">
-          <h3>فوق‌دیپلم نرم‌افزار کامپیوتر</h3>
-          <p>دانشگاه آزاد ساری</p>
+      <section style="margin-bottom:30px;">
+        <h2>مسیر تحصیلی و حرفه‌ای</h2>
+        <div class="timeline">
+          <div class="t-item">
+            <h3>فوق‌دیپلم نرم‌افزار کامپیوتر</h3>
+            <p>دانشگاه آزاد ساری</p>
+          </div>
+          <div class="t-item alt">
+            <h3>در حال تحصیل لیسانس نرم‌افزار کامپیوتر</h3>
+            <p>دانشگاه آزاد ساری</p>
+          </div>
+          <div class="t-item">
+            <h3>طراحی سایت ارگانیک</h3>
+            <p>پروژه دانشگاهی</p>
+          </div>
+          <div class="t-item alt">
+            <h3>تحقیق و ساخت سایت روان‌شناسی</h3>
+            <p>پژوهش شخصی</p>
+          </div>
+          <div class="t-item">
+            <h3>کار پروژه دبیرستان</h3>
+            <p>دبیرستان</p>
+          </div>
+          <div class="t-item alt">
+            <h3>تحقیق دباره html</h3>
+            <p>پژوهش شخصی</p>
+          </div>
+          <div class="t-item">
+            <h3>کار کردن سایت های برنامه نویسی</h3>
+            <p>پژوهش شخصی</p>
+          </div>
         </div>
-        <div class="t-item alt">
-          <h3>در حال تحصیل لیسانس نرم‌افزار کامپیوتر</h3>
-          <p>دانشگاه آزاد ساری</p>
-        </div>
-        <div class="t-item">
-          <h3>طراحی سایت ارگانیک</h3>
-          <p>پروژه دانشگاهی</p>
-        </div>
-        <div class="t-item alt">
-          <h3>تحقیق و ساخت سایت روان‌شناسی</h3>
-          <p>پژوهش شخصی</p>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section>
-      <h2>زبان‌ها</h2>
-      <div class="langs">
-        <div class="lang-row">
-          <span class="name">فارسی<small>زبان مادری</small></span>
-          <span class="dots"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></span>
+      <section>
+        <h2>زبان‌ها</h2>
+        <div class="langs">
+          <div class="lang-row">
+            <span class="name">فارسی<small>زبان مادری</small></span>
+            <span class="dots"><span class="on"></span><span class="on"></span><span class="on"></span><span
+                class="on"></span><span class="on"></span></span>
+          </div>
+          <div class="lang-row">
+            <span class="name">انگلیسی<small>خواندن و صحبت‌کردن</small></span>
+            <span class="dots"><span class="on"></span><span class="on"></span><span
+                class="on"></span><span></span><span></span></span>
+          </div>
         </div>
-        <div class="lang-row">
-          <span class="name">انگلیسی<small>خواندن و صحبت‌کردن</small></span>
-          <span class="dots"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></span>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="contact">
-      <h2>راه‌های ارتباطی</h2>
-      <div class="contact-list">
-        <a href="https://instagram.com/Amirmousavi8" target="_blank" rel="noopener"><span class="dot c1"></span>اینستاگرام — Amirmousavi8</a>
-        <a href="https://t.me/amirmsv" target="_blank" rel="noopener"><span class="dot c2"></span>تلگرام — amirmsv</a>
-        <a href="tel:+989113552800"><span class="dot c3"></span>0911-355-2800</a>
-      </div>
-    </section>
-  </div>
+      <section class="contact">
+        <h2>راه‌های ارتباطی</h2>
+        <div class="contact-list">
+          <a href="https://instagram.com/Amirmousavi8" target="_blank" rel="noopener"><span
+              class="dot c1"></span>اینستاگرام — Amirmousavi8</a>
+          <a href="https://t.me/amirmsv" target="_blank" rel="noopener"><span class="dot c2"></span>تلگرام — amirmsv</a>
+          <a href="tel:+989113552800"><span class="dot c3"></span>0911-355-2800</a>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
+
 </html>
